@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hirodoctor.hiro",
+      "sha256_cert_fingerprints": [
+        "F1:13:48:EE:5E:F8:4F:8D:AB:15:CA:84:51:14:41:48:ED:53:C3:12:30:6C:98:77:D9:CF:19:C4:E0:31:8F:49",
+        "22:4D:25:0B:D2:2A:62:0C:6A:42:9E:45:9B:73:D9:39:05:15:D8:04:6D:29:66:6C:24:CE:B5:EA:0F:D7:A2:9E"
+      ]
+    }
+  }
+]
